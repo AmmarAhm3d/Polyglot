@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+celery[redis]>=5.4
+redis>=5.0
+python-jose[cryptography]>=3.3
+pydantic>=2.8
+prometheus-fastapi-instrumentator>=6.1

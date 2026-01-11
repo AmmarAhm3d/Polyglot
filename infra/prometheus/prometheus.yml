@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "brain_django"
+    static_configs:
+      - targets: ["brain_django:8000"]
+
+  - job_name: "gateway_fastapi"
+    static_configs:
+      - targets: ["gateway_fastapi:8001"]
+
+  - job_name: "worker_flask"
+    static_configs:
+      - targets: ["worker_flask:9100"]
